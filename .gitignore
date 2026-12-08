@@ -1,0 +1,19 @@
+# Maven
+target/
+*.class
+
+# Local database and secrets
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.vgb
+.env
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+.vscode/*.log
